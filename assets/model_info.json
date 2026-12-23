@@ -1,0 +1,62 @@
+{
+  "subject": "Purple-leafed bok choy (plant only; bench, scale bar, and black kenzan removed)",
+  "coordinate_system": "Y-up, metric meters, stem base cut flat at y=0, centered at x=0,z=0 (glTF 2.0 standard)",
+  "units": "meters",
+  "height_cm": 18.57,
+  "canopy_width_x_cm": 27.04,
+  "canopy_depth_z_cm": 32.96,
+  "canopy_spread_max_cm": 32.96,
+  "total_surface_area_cm2": 3664.08,
+  "projected_canopy_area_cm2": 588.4,
+  "volume_cm3": 1055.53,
+  "bounding_box_m": {
+    "min": [
+      -0.1302,
+      0.0,
+      -0.13532
+    ],
+    "max": [
+      0.14021,
+      0.18568,
+      0.19429
+    ]
+  },
+  "kenzan_cut_height_above_bench_cm": 2.45,
+  "mesh_stats": {
+    "clean_vertices": 73834,
+    "faces": 148939,
+    "uv_vertices": 114831,
+    "texture_resolution": "2048x2048",
+    "uv_fill_pct": 43.54,
+    "observed_texel_pct": 68.51,
+    "is_watertight": false,
+    "is_winding_consistent": true
+  },
+  "gaussian_splatting_stats": {
+    "raw_gaussians": 869093,
+    "cropped_gaussians": 130490,
+    "keep_pct": 15.01,
+    "sh_degree": 3
+  },
+  "checkerboard_calibration": {
+    "pattern": "2x10 checkerboard, 1.0 cm squares (10 cm x 2 cm)",
+    "detected_views": 37,
+    "joint_inlier_views": 31,
+    "step_rel_std_pct": 0.997,
+    "collinearity_max_mm": 0.058,
+    "mean_reproj_err_px": 1.033,
+    "scale_m_per_colmap_unit": 0.115701
+  },
+  "silhouette_iou_mean": 0.9286,
+  "silhouette_iou_min": 0.8252,
+  "files": [
+    "bokchoy_mesh.glb",
+    "bokchoy_mesh.obj",
+    "material.mtl",
+    "BokChoyMaterial.png",
+    "bokchoy_texture.png",
+    "bokchoy_mesh_vertexcolor.ply",
+    "bokchoy_3dgs.ply",
+    "model_info.json"
+  ]
+}

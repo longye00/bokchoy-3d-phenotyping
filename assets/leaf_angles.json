@@ -1,0 +1,379 @@
+{
+  "subject": "Purple-leafed bok choy leaf angle & inclination phenotyping",
+  "reference_axis": "+Y upward (stem base cut flat at y=0, metric meters)",
+  "stem_axis_tilt_vs_y_deg": 3.54,
+  "canopy_lad": {
+    "upper_blade_area_cm2": 1673.14,
+    "mlia_upper_area_weighted_deg": 46.58,
+    "median_lia_deg": 45.77,
+    "sd_lia_deg": 21.27,
+    "q25_lia_deg": 30.27,
+    "q75_lia_deg": 63.34,
+    "mlia_two_sided_check_deg": 47.82,
+    "canopy_type": "Plagiophile (oblique 30-60 deg dominant)",
+    "lad_15deg_bins_pct": {
+      "0-15 deg": 6.92,
+      "15-30 deg": 17.72,
+      "30-45 deg": 24.05,
+      "45-60 deg": 21.94,
+      "60-75 deg": 17.54,
+      "75-90 deg": 11.83
+    }
+  },
+  "summary_overall": {
+    "count": 9,
+    "mean_petiole_stem_angle_deg": 62.33,
+    "mean_chord_stem_angle_deg": 62.48,
+    "mean_blade_inclination_pca_deg": 33.92,
+    "mean_blade_inclination_normal_deg": 48.65,
+    "mean_bend_angle_deg": 26.81
+  },
+  "summary_outer_whorl": {
+    "count": 5,
+    "mean_petiole_stem_angle_deg": 73.75,
+    "mean_chord_stem_angle_deg": 80.73,
+    "mean_blade_inclination_pca_deg": 17.74,
+    "mean_blade_inclination_normal_deg": 44.58,
+    "mean_bend_angle_deg": 27.64,
+    "mean_arc_length_cm": 11.33,
+    "mean_width_cm": 11.24,
+    "mean_upper_area_cm2": 238.61
+  },
+  "summary_inner_whorl": {
+    "count": 4,
+    "mean_petiole_stem_angle_deg": 48.05,
+    "mean_chord_stem_angle_deg": 39.66,
+    "mean_blade_inclination_pca_deg": 54.15,
+    "mean_blade_inclination_normal_deg": 53.73,
+    "mean_bend_angle_deg": 25.79,
+    "mean_arc_length_cm": 8.95,
+    "mean_width_cm": 7.56,
+    "mean_upper_area_cm2": 118.83
+  },
+  "leaves": [
+    {
+      "id": "L1",
+      "whorl": "Outer",
+      "verts": 4720,
+      "tip_r_cm": 12.08,
+      "tip_y_cm": 18.21,
+      "petiole_stem_angle_deg": 62.79,
+      "petiole_elevation_deg": 27.21,
+      "chord_stem_angle_deg": 58.4,
+      "blade_inclination_pca_deg": 22.74,
+      "blade_inclination_normal_mean_deg": 45.32,
+      "petiole_blade_bend_angle_deg": 32.74,
+      "azimuth_deg": 9.44,
+      "adjacent_azimuth_gap_whorl_deg": 75.72,
+      "adjacent_azimuth_gap_all_deg": 75.72,
+      "leaf_arc_length_cm": 8.79,
+      "leaf_chord_length_cm": 8.2,
+      "leaf_max_width_cm": 11.59,
+      "upper_area_cm2": 148.58,
+      "persistence_cm": 13.58,
+      "midrib_base_m": [
+        0.0543,
+        0.12982,
+        0.02555
+      ],
+      "midrib_tip_m": [
+        0.12402,
+        0.17277,
+        0.022
+      ],
+      "color_rgb": [
+        220,
+        56,
+        72
+      ]
+    },
+    {
+      "id": "L2",
+      "whorl": "Outer",
+      "verts": 11291,
+      "tip_r_cm": 18.86,
+      "tip_y_cm": 8.23,
+      "petiole_stem_angle_deg": 93.44,
+      "petiole_elevation_deg": -3.44,
+      "chord_stem_angle_deg": 98.16,
+      "blade_inclination_pca_deg": 12.73,
+      "blade_inclination_normal_mean_deg": 42.92,
+      "petiole_blade_bend_angle_deg": 22.03,
+      "azimuth_deg": 85.16,
+      "adjacent_azimuth_gap_whorl_deg": 38.34,
+      "adjacent_azimuth_gap_all_deg": 19.81,
+      "leaf_arc_length_cm": 12.15,
+      "leaf_chord_length_cm": 11.84,
+      "leaf_max_width_cm": 10.76,
+      "upper_area_cm2": 269.39,
+      "persistence_cm": 20.09,
+      "midrib_base_m": [
+        0.01107,
+        0.10285,
+        0.06372
+      ],
+      "midrib_tip_m": [
+        0.01291,
+        0.08605,
+        0.18086
+      ],
+      "color_rgb": [
+        36,
+        132,
+        214
+      ]
+    },
+    {
+      "id": "L3",
+      "whorl": "Outer",
+      "verts": 11550,
+      "tip_r_cm": 13.08,
+      "tip_y_cm": 11.05,
+      "petiole_stem_angle_deg": 41.17,
+      "petiole_elevation_deg": 48.83,
+      "chord_stem_angle_deg": 70.72,
+      "blade_inclination_pca_deg": 9.81,
+      "blade_inclination_normal_mean_deg": 41.01,
+      "petiole_blade_bend_angle_deg": 58.39,
+      "azimuth_deg": 123.5,
+      "adjacent_azimuth_gap_whorl_deg": 105.0,
+      "adjacent_azimuth_gap_all_deg": 70.48,
+      "leaf_arc_length_cm": 12.73,
+      "leaf_chord_length_cm": 11.15,
+      "leaf_max_width_cm": 12.84,
+      "upper_area_cm2": 251.36,
+      "persistence_cm": 18.18,
+      "midrib_base_m": [
+        -0.01138,
+        0.07153,
+        0.02179
+      ],
+      "midrib_tip_m": [
+        -0.07234,
+        0.10834,
+        0.10758
+      ],
+      "color_rgb": [
+        46,
+        178,
+        102
+      ]
+    },
+    {
+      "id": "L4",
+      "whorl": "Outer",
+      "verts": 10144,
+      "tip_r_cm": 15.18,
+      "tip_y_cm": 6.02,
+      "petiole_stem_angle_deg": 92.17,
+      "petiole_elevation_deg": -2.17,
+      "chord_stem_angle_deg": 102.81,
+      "blade_inclination_pca_deg": 28.91,
+      "blade_inclination_normal_mean_deg": 52.62,
+      "petiole_blade_bend_angle_deg": 15.45,
+      "azimuth_deg": 228.5,
+      "adjacent_azimuth_gap_whorl_deg": 89.07,
+      "adjacent_azimuth_gap_all_deg": 30.84,
+      "leaf_arc_length_cm": 11.75,
+      "leaf_chord_length_cm": 11.57,
+      "leaf_max_width_cm": 9.55,
+      "upper_area_cm2": 240.07,
+      "persistence_cm": 12.88,
+      "midrib_base_m": [
+        -0.02132,
+        0.0869,
+        -0.02739
+      ],
+      "midrib_tip_m": [
+        -0.09783,
+        0.06125,
+        -0.1103
+      ],
+      "color_rgb": [
+        242,
+        148,
+        34
+      ]
+    },
+    {
+      "id": "L5",
+      "whorl": "Outer",
+      "verts": 11466,
+      "tip_r_cm": 17.19,
+      "tip_y_cm": 16.21,
+      "petiole_stem_angle_deg": 79.18,
+      "petiole_elevation_deg": 10.82,
+      "chord_stem_angle_deg": 73.56,
+      "blade_inclination_pca_deg": 14.5,
+      "blade_inclination_normal_mean_deg": 41.03,
+      "petiole_blade_bend_angle_deg": 9.57,
+      "azimuth_deg": 317.57,
+      "adjacent_azimuth_gap_whorl_deg": 51.87,
+      "adjacent_azimuth_gap_all_deg": 36.96,
+      "leaf_arc_length_cm": 11.25,
+      "leaf_chord_length_cm": 11.15,
+      "leaf_max_width_cm": 11.47,
+      "upper_area_cm2": 283.67,
+      "persistence_cm": 52.37,
+      "midrib_base_m": [
+        0.04464,
+        0.12078,
+        -0.04817
+      ],
+      "midrib_tip_m": [
+        0.12691,
+        0.15234,
+        -0.11654
+      ],
+      "color_rgb": [
+        142,
+        76,
+        204
+      ]
+    },
+    {
+      "id": "L6",
+      "whorl": "Inner",
+      "verts": 2995,
+      "tip_r_cm": 7.81,
+      "tip_y_cm": 17.57,
+      "petiole_stem_angle_deg": 28.1,
+      "petiole_elevation_deg": 61.9,
+      "chord_stem_angle_deg": 32.77,
+      "blade_inclination_pca_deg": 53.94,
+      "blade_inclination_normal_mean_deg": 52.64,
+      "petiole_blade_bend_angle_deg": 8.93,
+      "azimuth_deg": 104.97,
+      "adjacent_azimuth_gap_whorl_deg": 89.01,
+      "adjacent_azimuth_gap_all_deg": 18.53,
+      "leaf_arc_length_cm": 8.51,
+      "leaf_chord_length_cm": 8.45,
+      "leaf_max_width_cm": 8.86,
+      "upper_area_cm2": 88.51,
+      "persistence_cm": 8.15,
+      "midrib_base_m": [
+        -0.00643,
+        0.10292,
+        0.03086
+      ],
+      "midrib_tip_m": [
+        -0.01996,
+        0.174,
+        0.07458
+      ],
+      "color_rgb": [
+        28,
+        186,
+        198
+      ]
+    },
+    {
+      "id": "L7",
+      "whorl": "Inner",
+      "verts": 2196,
+      "tip_r_cm": 1.49,
+      "tip_y_cm": 12.43,
+      "petiole_stem_angle_deg": 10.41,
+      "petiole_elevation_deg": 79.59,
+      "chord_stem_angle_deg": 12.06,
+      "blade_inclination_pca_deg": 85.11,
+      "blade_inclination_normal_mean_deg": 54.02,
+      "petiole_blade_bend_angle_deg": 20.03,
+      "azimuth_deg": 193.98,
+      "adjacent_azimuth_gap_whorl_deg": 65.36,
+      "adjacent_azimuth_gap_all_deg": 34.52,
+      "leaf_arc_length_cm": 6.21,
+      "leaf_chord_length_cm": 6.09,
+      "leaf_max_width_cm": 4.28,
+      "upper_area_cm2": 46.51,
+      "persistence_cm": 4.24,
+      "midrib_base_m": [
+        -0.00363,
+        0.06462,
+        0.001
+      ],
+      "midrib_tip_m": [
+        -0.01424,
+        0.12413,
+        -0.00599
+      ],
+      "color_rgb": [
+        228,
+        92,
+        168
+      ]
+    },
+    {
+      "id": "L8",
+      "whorl": "Inner",
+      "verts": 6921,
+      "tip_r_cm": 9.92,
+      "tip_y_cm": 16.07,
+      "petiole_stem_angle_deg": 30.69,
+      "petiole_elevation_deg": 59.31,
+      "chord_stem_angle_deg": 44.4,
+      "blade_inclination_pca_deg": 41.43,
+      "blade_inclination_normal_mean_deg": 49.51,
+      "petiole_blade_bend_angle_deg": 34.46,
+      "azimuth_deg": 259.34,
+      "adjacent_azimuth_gap_whorl_deg": 95.19,
+      "adjacent_azimuth_gap_all_deg": 58.23,
+      "leaf_arc_length_cm": 12.5,
+      "leaf_chord_length_cm": 11.97,
+      "leaf_max_width_cm": 8.75,
+      "upper_area_cm2": 160.99,
+      "persistence_cm": 11.65,
+      "midrib_base_m": [
+        -0.008,
+        0.07294,
+        -0.01232
+      ],
+      "midrib_tip_m": [
+        -0.01795,
+        0.1585,
+        -0.0955
+      ],
+      "color_rgb": [
+        154,
+        186,
+        40
+      ]
+    },
+    {
+      "id": "L9",
+      "whorl": "Inner",
+      "verts": 9415,
+      "tip_r_cm": 4.96,
+      "tip_y_cm": 12.38,
+      "petiole_stem_angle_deg": 122.98,
+      "petiole_elevation_deg": -32.98,
+      "chord_stem_angle_deg": 69.4,
+      "blade_inclination_pca_deg": 36.1,
+      "blade_inclination_normal_mean_deg": 58.76,
+      "petiole_blade_bend_angle_deg": 39.72,
+      "azimuth_deg": 354.53,
+      "adjacent_azimuth_gap_whorl_deg": 110.44,
+      "adjacent_azimuth_gap_all_deg": 14.91,
+      "leaf_arc_length_cm": 8.59,
+      "leaf_chord_length_cm": 6.57,
+      "leaf_max_width_cm": 8.34,
+      "upper_area_cm2": 179.3,
+      "persistence_cm": 6.99,
+      "midrib_base_m": [
+        0.00311,
+        0.09976,
+        0.00818
+      ],
+      "midrib_tip_m": [
+        0.0618,
+        0.12288,
+        -0.01034
+      ],
+      "color_rgb": [
+        138,
+        102,
+        66
+      ]
+    }
+  ]
+}
